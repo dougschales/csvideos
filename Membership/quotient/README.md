@@ -1,7 +1,7 @@
 # Quotient filters (membership series)
 
 Manim Community Edition video (~14 min) with EN / ES / ZH-Hans subtitles.
-Assumes video 3 (`../3/`, cuckoo filters). It names xor and range filters, but
+Assumes video 3 (`../cuckoofilter/`, cuckoo filters). It names xor and range filters, but
 does not assume that the viewer has seen those videos.
 
 ## Chapters

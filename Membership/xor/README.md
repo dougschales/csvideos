@@ -1,7 +1,7 @@
 # Xor filters (membership series)
 
 Manim Community Edition video (~14 min) with EN / ES / ZH-Hans subtitles.
-Follows video 3 (`../3/`), which introduces cuckoo filters, and comes before
+Follows video 3 (`../cuckoofilter/`), which introduces cuckoo filters, and comes before
 the Ribbon filter video (`../Rainbow/`).
 
 ## Chapters

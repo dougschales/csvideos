@@ -13,7 +13,7 @@ English, Spanish and Chinese (Simplified).
 
 This video is an introduction to Xor Filters and their variants
 (xor8/xor16, xor+, binary fuse). It is a follow-on to video 3, which
-introduces Cuckoo Filters (located in ../3/).
+introduces Cuckoo Filters (located in ../cuckoofilter/).
 It should provide a brief history of Xor filters, followed by an
 explanation of how they work.  It should explain, pros/cons and then
 give several examples of where they are beneficial, as well as some

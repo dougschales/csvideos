@@ -1,7 +1,7 @@
 # Ribbon filters (membership series)
 
 Manim Community Edition video (~14 min) with EN / ES / ZH-Hans subtitles.
-Follows video 3 (`../3/`), which introduces cuckoo filters.
+Follows video 3 (`../cuckoofilter/`), which introduces cuckoo filters.
 
 The directory is named `Rainbow`, but the subject is the **Ribbon** filter
 promised in videos 1 and 2.

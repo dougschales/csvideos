@@ -1,7 +1,7 @@
 # Cuckoo filters (video 3 of the membership series)
 
 Manim Community Edition video (~14 min) with EN / ES / ZH-Hans subtitles.
-Follows video 2 (`../2/`), which introduces Bloom filters.
+Follows video 2 (`../bloomfilter/`), which introduces Bloom filters.
 
 ## Chapters
 

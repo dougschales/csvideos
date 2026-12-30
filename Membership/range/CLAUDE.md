@@ -13,7 +13,7 @@ English, Spanish and Chinese (Simplified).
 
 This video is an introduction to Range Filters (prefix Bloom filters,
 Rosetta, SuRF, Grafite, and other variants). It builds on video 2, which
-introduces Bloom Filters (located in ../2/).
+introduces Bloom Filters (located in ../bloomfilter/).
 It should provide a brief history of Range filters, followed by an
 explanation of how they work.  It should explain, pros/cons and then
 give several examples of where they are beneficial, as well as some

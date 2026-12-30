@@ -13,7 +13,7 @@ English, Spanish and Chinese (Simplified).
 
 This video is an introduction to Quotient Filters and their variants
 (counting, vector, InfiniFilter, maplets). It builds on video 3, which
-introduces Cuckoo Filters (located in ../3/).
+introduces Cuckoo Filters (located in ../cuckoofilter/).
 It should provide a brief history of Quotient filters, followed by an
 explanation of how they work.  It should explain, pros/cons and then
 give several examples of where they are beneficial, as well as some

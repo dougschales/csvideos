@@ -1,7 +1,7 @@
 # Range filters (membership series)
 
 Manim Community Edition video (~12 min) with EN / ES / ZH-Hans subtitles.
-Assumes video 2 (`../2/`, Bloom filters). It mentions quotient filters once, but
+Assumes video 2 (`../bloomfilter/`, Bloom filters). It mentions quotient filters once, but
 does not assume that the viewer has seen that video.
 
 ## Chapters

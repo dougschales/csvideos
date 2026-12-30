@@ -1,7 +1,7 @@
 # Bloom filters (video 2 of the membership series)
 
 Manim Community Edition video (~13 min) with EN / ES / ZH-Hans subtitles.
-Follows video 1 (`../1/`), which introduces membership estimation in general.
+Follows video 1 (`../Intro/`), which introduces membership estimation in general.
 
 ## Chapters
 

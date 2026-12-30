@@ -13,7 +13,7 @@ English, Spanish and Chinese (Simplified).
 ## Content
 
 This video is an introductioin to Cuckoo Filters. It is a follow-on to
-video 2, which introduces Bloom Filters (located in ../2/).
+video 2, which introduces Bloom Filters (located in ../bloomfilter/).
 It should provide a brief history of Cuckoo filters, followed by an
 explanation of how they work.  It should explain, pros/cons and then
 give several examples of where they are beneficial, as well as some
